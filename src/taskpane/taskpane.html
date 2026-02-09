@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Outlook Event Creator</title>
+
+    <!-- Fluent UI (React) CSS - モダンなアイコンのために残します -->
+    <link rel="stylesheet" href="https://static2.sharepointonline.com/files/fabric/office-ui-fabric-core/9.6.1/fabric.min.css">
+
+    <!-- Custom styles -->
+    <link href="taskpane.css" rel="stylesheet" type="text/css" />
+
+    <!-- Office.js -->
+    <script type="text/javascript" src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+</head>
+<body>
+    <div id="app-body"> <!-- ms-Fabric などの Fluent UI クラスはカスタムスタイルと干渉する可能性があるので削除 -->
+        <p class="custom-text">選択されたメールからイベントを作成します。</p>
+        <button class="custom-button" id="create-event-button">
+            <span class="ms-Icon ms-Icon--AddEvent custom-icon"></span> <!-- Fluent UI アイコンとカスタムアイコンスタイルを適用 -->
+            <span class="custom-button-label">イベント作成</span>
+        </button>
+        <div id="message" class="custom-message"></div>
+    </div>
+    <script type="text/javascript" src="taskpane.js"></script>
+</body>
+</html>
