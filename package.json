@@ -1,10 +1,8 @@
 {
-  "name": "office-addin-taskpane-js",
-  "version": "0.0.1",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/OfficeDev/Office-Addin-TaskPane-JS.git"
-  },
+  "name": "disney-markup-scheduler",
+  "version": "1.0.0",
+  "description": "Disney Aulani Markup Change通知メールから自動的にOutlookカレンダーイベントを作成するOfficeアドイン",
+  "author": "髙橋",
   "license": "MIT",
   "config": {
     "app_to_debug": "outlook",

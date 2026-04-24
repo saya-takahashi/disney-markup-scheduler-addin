@@ -1,14 +1,24 @@
-/* 基本設定 */
+/**
+ * Disney Markup Scheduler - Taskpane Styles
+ * Outlookアドインのタスクペインスタイル定義
+ */
+
+/* ============================================================
+   基本設定
+   ============================================================ */
 html, body {
     height: 100%;
     margin: 0;
     padding: 0;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Office製品に合わせたフォント */
-    background-color: #F5F5F5; /* サブカラー */
-    line-height: 1.5; /* 行間 */
-    overflow: hidden; /* スクロールバーを隠す */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #F5F5F5;
+    line-height: 1.5;
+    overflow: hidden;
 }
 
+/* ============================================================
+   メインコンテナ
+   ============================================================ */
 #app-body {
     display: flex;
     flex-direction: column;
@@ -17,16 +27,19 @@ html, body {
     height: 100%;
     padding: 20px;
     box-sizing: border-box;
-    background-color: #FFFFFF; /* ボックスの背景色 */
-    border-radius: 15px; /* 角丸 */
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* 影 */
-    margin: 20px; /* 周囲に余白 */
-    width: calc(100% - 40px); /* 左右の余白を考慮 */
-    max-width: 400px; /* 最大幅を設定して中央寄せ */
+    background-color: #FFFFFF;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin: 20px;
+    width: calc(100% - 40px);
+    max-width: 400px;
     margin-left: auto;
     margin-right: auto;
 }
 
+/* ============================================================
+   テキスト要素
+   ============================================================ */
 .custom-text {
     font-size: 1.1em;
     color: #333333;
@@ -34,70 +47,71 @@ html, body {
     margin-bottom: 20px;
 }
 
-/* カスタムボタン */
+/* ============================================================
+   ボタン
+   ============================================================ */
 .custom-button {
-    background-color: #00B900; /* メインカラー */
-    color: #FFFFFF; /* 文字色 */
+    background-color: #00B900;
+    color: #FFFFFF;
     border: none;
-    border-radius: 20px; /* 角丸 */
+    border-radius: 20px;
     padding: 12px 25px;
     font-size: 1.1em;
     font-weight: bold;
     cursor: pointer;
     display: flex;
     align-items: center;
-    gap: 10px; /* アイコンとテキストの間隔 */
-    transition: background-color 0.3s ease, transform 0.2s ease; /* ホバーアニメーション */
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); /* 影 */
+    gap: 10px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
 }
 
+/* ボタンホバー時 */
 .custom-button:hover {
-    background-color: #008B00; /* ホバー時の色を少し濃く */
-    transform: translateY(-2px); /* 少し浮き上がる */
+    background-color: #008B00;
+    transform: translateY(-2px);
 }
 
+/* ボタンクリック時 */
 .custom-button:active {
-    background-color: #006A00; /* クリック時の色 */
+    background-color: #006A00;
     transform: translateY(0);
     box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
 }
 
-/* カスタムアイコン */
+/* ============================================================
+   アイコン
+   ============================================================ */
 .custom-icon {
-    font-size: 1.3em; /* アイコンサイズ */
-    background-color: #E3F2FD; /* アクセントカラー */
-    color: #00B900; /* アイコン色をメインカラーに */
-    border-radius: 50%; /* 完全な円形 */
-    width: 30px; /* 円の幅 */
-    height: 30px; /* 円の高さ */
+    font-size: 1.3em;
+    background-color: #E3F2FD;
+    color: #00B900;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
     display: flex;
     justify-content: center;
     align-items: center;
-    line-height: 1; /* アイコンの縦位置調整 */
+    line-height: 1;
 }
 
-.custom-button-label {
-    /* 必要であればラベルのスタイルを調整 */
-}
-
-/* メッセージ表示エリア */
+/* ============================================================
+   メッセージ表示エリア
+   ============================================================ */
 .custom-message {
     margin-top: 20px;
     padding: 10px 15px;
-    border-radius: 15px; /* 角丸 */
+    border-radius: 15px;
     font-size: 0.9em;
     text-align: center;
     color: #333333;
-    background-color: #F5F5F5; /* サブカラー */
+    background-color: #F5F5F5;
     border: 1px solid #DDDDDD;
-    opacity: 0; /* 初期状態は非表示 */
+    opacity: 0;
     transition: opacity 0.5s ease;
 }
 
+/* メッセージ表示状態 */
 .custom-message.visible {
-    opacity: 1; /* 表示時にフェードイン */
+    opacity: 1;
 }
-
-/* スライド: 16:9 はタスクペインの全体サイズに関わるため、CSSだけでは完全に制御できません。
-   タスクペインのデフォルトのサイズ設定に依存します。
-   ここでは、タスクペインのコンテンツが中央に配置されるように調整しています。 */

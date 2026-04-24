@@ -1,29 +1,41 @@
 <!DOCTYPE html>
+<!--
+    Disney Markup Scheduler - Taskpane UI
+    選択されたメールから自動的にOutlookカレンダーイベントを作成します。
+-->
 <html>
 <head>
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=Edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Outlook Event Creator</title>
+    <title>Disney Markup Scheduler</title>
 
-    <!-- Fluent UI (React) CSS - モダンなアイコンのために残します -->
+    <!-- Fluent UI CSS - モダンなアイコンを使用 -->
     <link rel="stylesheet" href="https://static2.sharepointonline.com/files/fabric/office-ui-fabric-core/9.6.1/fabric.min.css">
 
-    <!-- Custom styles -->
+    <!-- カスタムスタイル -->
     <link href="taskpane.css" rel="stylesheet" type="text/css" />
 
-    <!-- Office.js -->
+    <!-- Office.js ライブラリ -->
     <script type="text/javascript" src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
 </head>
 <body>
-    <div id="app-body"> <!-- ms-Fabric などの Fluent UI クラスはカスタムスタイルと干渉する可能性があるので削除 -->
+    <!-- メインコンテナ -->
+    <div id="app-body">
+        <!-- 説明文 -->
         <p class="custom-text">選択されたメールからイベントを作成します。</p>
+
+        <!-- イベント作成ボタン -->
         <button class="custom-button" id="create-event-button">
-            <span class="ms-Icon ms-Icon--AddEvent custom-icon"></span> <!-- Fluent UI アイコンとカスタムアイコンスタイルを適用 -->
+            <span class="ms-Icon ms-Icon--AddEvent custom-icon"></span>
             <span class="custom-button-label">イベント作成</span>
         </button>
+
+        <!-- ステータスメッセージ表示エリア -->
         <div id="message" class="custom-message"></div>
     </div>
+
+    <!-- メインスクリプト -->
     <script type="text/javascript" src="taskpane.js"></script>
 </body>
 </html>
